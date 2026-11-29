@@ -18,6 +18,20 @@ Museは、チャットで依頼すると、添付ファイルを読んだり、�
 3. GitHubへのアクセス許可が表示されたら、今回の作業だけ許可します。
 4. 翻訳が終わったら、添付された `元のファイル名日本語訳.md` をダウンロードします（例：`Paper.pdf` → `Paper日本語訳.md`）。
 
+## ユーザー向け：ChatGPTで使う（通常のチャット）
+
+1. [ChatGPT](https://chatgpt.com/)で新しいチャットを開き、英語のPDFを添付します。WorkやGitHub連携は不要です。
+2. 次の2行をコピーして送ります。
+
+   ```text
+   https://github.com/yamaizumiminoru/muse-translation/blob/main/README.md
+   このREADMEに従って、添付PDFを全文翻訳し、日本語訳をMarkdownファイルでください。
+   ```
+
+3. 完成した `元のファイル名日本語訳.md` をダウンロードします。
+
+READMEを開けないと言われたら、GitHubから `README.md` をダウンロードし、同じチャットに追加で添付してください。通常は `check.py` の添付・実行は不要です。
+
 ## AIへの実行手順（このREADMEが入口）
 
 ### 0. 安全と能力確認
